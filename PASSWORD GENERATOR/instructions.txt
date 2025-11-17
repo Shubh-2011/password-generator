@@ -1,0 +1,16 @@
+HOW TO USE:
+
+1. Run the file:
+   python password_generator.py
+
+2. Enter the length of your password.
+
+3. Choose:
+   - Lowercase? (y/n)
+   - Uppercase? (y/n)
+   - Digits? (y/n)
+   - Symbols? (y/n)
+
+4. Your password will be generated instantly.
+
+5. Type 'y' to save it in passwords.txt
